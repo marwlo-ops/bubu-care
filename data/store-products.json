@@ -1,6 +1,6 @@
 {
   "source": "Public structured product data from official retailer pages",
-  "updatedAt": "2026-11-28T15:37:31.674458+00:00",
+  "updatedAt": "2026-11-29T15:39:07.712633+00:00",
   "rules": {
     "maxPricePLN": 100,
     "minimumDiscountPercent": 20,
